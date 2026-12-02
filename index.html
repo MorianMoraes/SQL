@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achados e Perdidos - escola</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;max-width: 900px; margin: 20px auto; padding: 0 15 px;}
+        form {display: grid;gap: 10px; background-color: #f4f6f9; padding: 15px;border-radius: 8px; margin-bottom: 25px;}
+        input, button{padding: 8px;font-size: 14px;}
+        button{cursor: pointer;background: #0f2c59; color:white;border: none; border-radius: 4px;}
+        table{width: 100%;border-collapse: collapse;}
+        th, td{border: 1px solid #ccc; padding: 8px; text-align: left;}
+        th{background-color: #0f2c59; color: white;}
+    </style>
+</head>
+<body>
+    <h1>📦 sistema Achados e Perdidos</h1>
+
+    <!-- formulário de cadastro [C - CREATE] -->
+     <form id="form-cadastro">
+        <h2>Cadastrar novo item encontrado</h2>
+        <input type="text" id="titulo" placeholder="Garrafa azul" required>
+        <input type="text" id="descricao" placeholder="azul, agua de serra, com canudo" required>
+        <input type="text" id="local_encontrado" placeholder="quadra" required>
+        <input type="date" id="data_encontro" required>
+        <button type="submit">Cadastrar Item</button>
+    </form>
+
+    <!-- tabela  de listagem [R - READ / U - UPDATE / D - DELETE]-->
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Título</th>
+                <th>Descrição</th>
+                <th>Local</th>
+                <th>Data</th>
+                <th>status</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <!-- o javascript  que faz as requisições para o python -->
+         <tbody id="tabela-itens"> </tbody>
+         </table>
+<!-- importa o javascript que faz as requisições para o python -->
+<script src="script.js"></script>
+</body>
+</html>
